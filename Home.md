@@ -1,7 +1,7 @@
 # Welcome to the MRCV wiki!
 
-Here you can peruse the sidebar for information (steps) on how to run the code.
-This wiki is meant to address any issues you might have – especially for beginners who are trying to get this working and are stuck.
+## Here you can peruse the sidebar for information (steps) on how to run the code.
+## This wiki is meant to address any issues you might have – especially for beginners who are trying to get this working and are stuck.
 
 At the same time that MRCV is the title of the musical work, it is the name of the code repository that accompanies said musical work. The main purpose of this work is to introduce the non-technical &| non-machine-learning-ai people to AI/ML (artificial intelligence/machine learning [used interchangeably in this case]). 
 
